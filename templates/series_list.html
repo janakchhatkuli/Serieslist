@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Series List</title>
+</head>
+<body>
+    <h1>My Series List</h1>
+    <ul>
+        {% for s in series %}
+            <li>{{ s.title }} ({{ s.platform }}) - {{ s.seasons }} seasons</li>
+        {% empty %}
+            <li>No series added yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
